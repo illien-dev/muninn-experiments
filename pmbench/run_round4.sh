@@ -11,7 +11,7 @@ RUNS=${3:-3}
 ARMS=${ARMS:-"muninn_store single_baseline todo_ledger"}
 MODEL=${4:-claude-sonnet-5}
 PORT=30002
-export MUNINN_BIN=${MUNINN_BIN:-/home/ilien/Projects/muninn/target/release/muninn}
+export MUNINN_BIN=${MUNINN_BIN:-/home/illien/Projects/muninn/target/release/muninn}
 PY="$PMB/.venv/bin/python"
 SCN="$PMB/data/synthetic_week_v9.json"
 mkdir -p "$OUT"

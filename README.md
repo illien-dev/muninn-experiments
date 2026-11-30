@@ -1,8 +1,8 @@
 # Muninn experiments
 
-The experiments behind the figures in [Muninn](https://github.com/ilien-dev/muninn): pre-registrations,
+The experiments behind the figures in [Muninn](https://github.com/illien-dev/muninn): pre-registrations,
 gate reports, harnesses and raw results. Until Muninn commit
-[`e3bf0f0`](https://github.com/ilien-dev/muninn/tree/e3bf0f0ef81c594bb5071913ee29ee911e50b902/crates/muninn-bench)
+[`e3bf0f0`](https://github.com/illien-dev/muninn/tree/e3bf0f0ef81c594bb5071913ee29ee911e50b902/crates/muninn-bench)
 they lived in that repository under `crates/muninn-bench/experiment/` and
 `crates/muninn-bench/pmbench/`. This repository is a byte-for-byte copy of those two folders at
 that commit; their earlier history is in the Muninn repository.
