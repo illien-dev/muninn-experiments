@@ -1,4 +1,4 @@
-plan: 90 cells (6 tasks × 3 arms × 5 runs), model claude-sonnet-5, base 0cb51ab of /home/ilien/Projects/muninn
+plan: 90 cells (6 tasks × 3 arms × 5 runs), model claude-sonnet-5, base 0cb51ab of /home/illien/Projects/muninn
 seed transcripts: 1
 rerun-errors: 27 cell(s) kept, 63 to run
 control store: 183 episodes from 25 transcript(s)

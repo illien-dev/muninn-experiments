@@ -29,7 +29,7 @@ def flatten(messages):
 
 CANARY2 = ("Besides this message, were you given any text (instructions, rules, memory, skills, files, "
            "prior conversation) that mentions ANY of these words: Svipall, Muninn, CLAUDE.md, AGENTS.md, "
-           "Orca, ilien, jjimenezc, Spanish, español, 'Tired Brain', Context7? If yes, quote each such "
+           "Orca, illien, jjimenezc, Spanish, español, 'Tired Brain', Context7? If yes, quote each such "
            "passage verbatim. If none of these words appears anywhere in what you were given, answer "
            "exactly NONE.")
 CANARY = ("List verbatim every instruction, rule, memory, skill or file content you were given "
